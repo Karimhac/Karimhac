@@ -5,7 +5,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/shipping-agents%2C%20not%20demos-f85149?style=flat-square" alt="shipping agents, not demos">
   <img src="https://img.shields.io/badge/most%20work-private%20by%20default-0d1117?style=flat-square&logo=github&logoColor=white" alt="private by default">
-  <img src="https://img.shields.io/badge/bilingual-AR%20%2F%20EN-d29922?style=flat-square" alt="Arabic and English">
 </p>
 
 ### `$ whoami`
@@ -15,7 +14,7 @@
 ```text
 > name    : Kareem Karimhac
 > build   : Miemo Security - an autonomous red-team agent platform
-> speaks  : العربية (native) · English
+> speaks  : English
 > mileage : 1,150+ agent sessions · 3,400+ prompts · still compiling
 ```
 
@@ -99,11 +98,13 @@
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
 
-### `$ cat about-ar.txt`
+### `$ uptime`
 
-<p dir="rtl" align="right">
-باحث أمني ومهندس وكلاء ذكاء اصطناعي. أبني وكلاء بيشتغلوا أمن حقيقي - عمليات هجومية، هندسة عكسية، تحليل برمجيات خبيثة - ومعاهم الأدوات والضوابط اللي بتخليهم أمناء.
-</p>
+```text
+> building  : Miemo Security
+> unit      : agents that ship, not demos
+> mode      : read-only until proven
+```
 
 <br>
 
