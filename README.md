@@ -22,10 +22,10 @@
 
 | | Area | What I work on |
 |---|---|---|
-| 🛡️ | **Offensive security** | red teaming, pentesting, exploitation, CTF |
-| 🔍 | **Reverse engineering** | native binaries, managed code, Electron, firmware |
-| 🧠 | **AI agents** | tool use, MCP, multi-agent orchestration, evals |
-| ⚙️ | **Systems** | Go services, TypeScript UIs, Python tooling |
+| <img src="icon-offense.svg" width="22" alt="offense"> | **Offensive security** | red teaming, pentesting, exploitation, CTF |
+| <img src="icon-re.svg" width="22" alt="reverse engineering"> | **Reverse engineering** | native binaries, managed code, Electron, firmware |
+| <img src="icon-agents.svg" width="22" alt="AI agents"> | **AI agents** | tool use, MCP, multi-agent orchestration, evals |
+| <img src="icon-systems.svg" width="22" alt="systems"> | **Systems** | Go services, TypeScript UIs, Python tooling |
 
 ### `$ cat featured-work.md`
 
@@ -33,9 +33,9 @@
 
 | Project | What it is |
 |---|---|
-| 🛡️ **Miemo Security** | Autonomous red-team agent platform - Go runtime, CLI, MCP server, an evidence ledger with human approvals, and a skill system for offensive workflows. |
-| 🔍 **REA** | Reverse-engineering agent environment - explains real artifacts (native, managed, Electron/JS, firmware, browser) with evidence instead of guesses. |
-| ⚔️ **Arena** | Agent harness and skill pack for running multi-agent offensive sprints. |
+| <img src="icon-miemo.svg" width="20" alt="Miemo Security"> **Miemo Security** | Autonomous red-team agent platform - Go runtime, CLI, MCP server, an evidence ledger with human approvals, and a skill system for offensive workflows. |
+| <img src="icon-radar.svg" width="20" alt="REA"> **REA** | Reverse-engineering agent environment - explains real artifacts (native, managed, Electron/JS, firmware, browser) with evidence instead of guesses. |
+| <img src="icon-swords.svg" width="20" alt="Arena"> **Arena** | Agent harness and skill pack for running multi-agent offensive sprints. |
 
 ### `$ cat principles.txt`
 
