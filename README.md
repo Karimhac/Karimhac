@@ -2,6 +2,12 @@
   <img src="banner.svg" alt="Kareem Karimhac - security researcher and AI agent engineer" width="100%">
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/shipping-agents%2C%20not%20demos-f85149?style=flat-square" alt="shipping agents, not demos">
+  <img src="https://img.shields.io/badge/most%20work-private%20by%20default-0d1117?style=flat-square&logo=github&logoColor=white" alt="private by default">
+  <img src="https://img.shields.io/badge/bilingual-AR%20%2F%20EN-d29922?style=flat-square" alt="Arabic and English">
+</p>
+
 ### `$ whoami`
 
 **Security researcher & AI agent engineer.** I build autonomous agents that do real security work - offensive operations, reverse engineering, malware analysis - together with the harnesses, tools and guardrails that keep them honest.
@@ -10,6 +16,7 @@
 > name    : Kareem Karimhac
 > build   : Miemo Security - an autonomous red-team agent platform
 > speaks  : العربية (native) · English
+> mileage : 1,150+ agent sessions · 3,400+ prompts · still compiling
 ```
 
 ### `$ ls focus/`
@@ -25,9 +32,20 @@
 
 > Most of my work lives in private repositories - this is what I'm building.
 
-- **Miemo Security** - an autonomous security agent: Go runtime, CLI, MCP server, an evidence ledger with human approvals, and a skill system for offensive workflows.
-- **REA** - a reverse-engineering agent environment that explains real artifacts (native, managed, Electron/JS, firmware, browser targets) with evidence instead of guesses.
-- **Arena** - an agent harness and skill pack for running multi-agent offensive sprints.
+| Project | What it is |
+|---|---|
+| 🛡️ **Miemo Security** | Autonomous red-team agent platform - Go runtime, CLI, MCP server, an evidence ledger with human approvals, and a skill system for offensive workflows. |
+| 🔍 **REA** | Reverse-engineering agent environment - explains real artifacts (native, managed, Electron/JS, firmware, browser) with evidence instead of guesses. |
+| ⚔️ **Arena** | Agent harness and skill pack for running multi-agent offensive sprints. |
+
+### `$ cat principles.txt`
+
+```text
+1. Evidence over claims  - show the bytes, the line, the log.
+2. Read-only until proven - approvals before damage.
+3. Real delegation        - children get real tools, not theater.
+4. Ship it, or say why not.
+```
 
 ### `$ stack --all`
 
@@ -81,8 +99,14 @@
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
 
----
+### `$ cat about-ar.txt`
+
+<p dir="rtl" align="right">
+باحث أمني ومهندس وكلاء ذكاء اصطناعي. أبني وكلاء بيشتغلوا أمن حقيقي - عمليات هجومية، هندسة عكسية، تحليل برمجيات خبيثة - ومعاهم الأدوات والضوابط اللي بتخليهم أمناء.
+</p>
+
+<br>
 
 <p align="center">
-  <sub>Always building - most of it never leaves the lab.</sub>
+  <img src="footer.svg" alt="karimhac@lab: exit" width="100%">
 </p>
